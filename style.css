@@ -1,0 +1,245 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Poppins, Helvetica, sans-serif;
+    /* justify-items: center; */
+}
+
+.chead{
+    box-shadow: 0 0 7px rgba(0, 0, 0, 0.1);
+    height: 86px;
+    position: fixed;
+    justify-items: center;
+    width: 100%;
+    background-color: #ffffff;
+    z-index: 1;
+}
+
+.head{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    align-items: center;
+    line-height: 23px;
+}
+
+.head img{
+    width: 77px;
+    height: 77px;
+}
+
+.head ul{
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #00208A;
+}
+
+.first{
+    padding-top: 80px;
+    margin-bottom: 51px;
+    display: flex;
+    width: 80%;
+    justify-self: center;
+}
+
+.first-left{
+    padding: 51px 0 51px 0;
+    margin-right: 56px;
+    width: 47%;
+}
+
+.first-left h1{
+    font-size: 64px;
+    font-weight: 700;
+    color: #000E42;
+    line-height: 70.4px;
+    padding: 0 0 10px;
+}
+
+.first-left p{
+    color: #474747;
+    font-size: 16px;
+    line-height: 28.8px;
+    font-weight: 500;
+}
+
+.first-left button{
+    line-height: 23.8px;
+    background-color: #00208A;
+    color: #FFFFFF;
+    border: 0px solid  #FFFFFF;
+    padding: 16px 32px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 16px;
+    margin-top: 30px;
+}
+
+.first-right img{
+    height: 477px;
+    width: 469px;
+}
+
+.start h2{
+    font-size: 42px;
+    font-weight: 600;
+    color: #000E42;
+    padding-bottom: 10px;
+    text-align: left;
+    line-height: 50.4px;
+    width: 80%;
+    justify-self: center;
+}
+
+.trio{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    justify-self: center;
+}
+
+.trio-item{
+    width: 30%;
+    margin-right: 56px;
+    padding: 25px 0;
+}
+
+.trio-item h3{
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #000E54;
+    padding-bottom: 10px;
+    margin: 20px 0 0 0;
+}
+
+.trio-item p{
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 23.1px;
+    color: #666666;
+    margin-bottom: 20px;
+}
+
+.trio-item img{
+    max-width: 100%;
+    filter: grayscale(1);
+    z-index: 9999
+}
+
+.trio-item button{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 27.2px;
+    color:#26364E;
+    background-color: #ffffff;
+    border: 0px;
+    border-bottom: 2px solid #26364E;
+    padding: 5px 0;
+}
+
+.courses{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    justify-self: center;
+}
+
+.courses-item h3{
+    padding: 0 0 10px 0;
+    font-size: 18px;
+    line-height: 25.2px;
+}
+
+.courses-item h3 strong{
+    font-weight: 700;
+    color: #333333;
+}
+
+.courses-item{
+    width: 30%;
+    margin-right: 56px;
+    padding: 51px 0 25px 0;
+    margin-bottom: 51px;
+}
+
+.courses-item p{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 28px;
+    color: #666666;
+    border-bottom: 1px solid #98d2f9;
+    margin-top: 15px;
+}
+
+.pd{
+    font-size: 16px;
+    line-height: 22.4px;
+}
+
+.topcourse{
+    width: 80%;
+    justify-self: center;
+    padding: 25px 0;
+    margin: 51px 0 0 0;
+}
+
+.topcourse h2{
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 57.6px;
+    padding-bottom: 10px;
+    color: #333333;
+}
+
+.topcourse p{
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 28.8px;
+    margin-bottom: 20px;
+}
+
+.topcourse button{
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 23.8px;
+    color: #00208A;
+    text-decoration: underline;
+    border: 0px;
+    background-color: #ffffff;
+}
+
+.contain1{
+    padding: 25px 0;
+    width: 80%;
+    justify-self: center;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.contain1-item{
+    width: 47%;
+    padding: 60px;
+    border-radius: 25px;
+}
+
+.contain1-item img{
+    max-width: 100%;
+}
+
+.se{
+    margin-right: 56px;
+    background-color: #d5eaf3;
+    box-shadow: rgba(0, 135, 28, 0.2) 0px 60px 80px 0px;
+}
+
+.dsa{
+    border: 0px solid rgb(51, 51, 51);
+    box-shadow: rgba(254, 139, 119, 0.3) 0px 60px 80px 0px;
+    background-color: rgb(238, 239, 189);
+    background: transparent;
+}
